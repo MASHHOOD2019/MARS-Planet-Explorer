@@ -6,7 +6,7 @@ A placeholder README. This repo is empty: it has no code, no files, and nothing 
 
 There is nothing to screenshot. The repo has no app, no images, and no files at all.
 
-![Empty repo, verified 11 Dec 2026](../screenshots/mars-planet-explorer/empty-repo.png)
+![Empty repo, verified 11 Dec 2026](screenshots/mars-planet-explorer/empty-repo.png)
 
 ## What is real, and what is not
 
